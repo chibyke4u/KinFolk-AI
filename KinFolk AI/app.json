@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "KinsFolk",
+    "slug": "kinsfolk-2025",
+    "version": "1.0.0",
+    "assetBundlePatterns": ["**/*"],
+    "web": {
+      "favicon": "./assets/icon.png"
+    }
+  }
+}
